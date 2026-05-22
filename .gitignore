@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 环境配置（包含敏感信息）
+.env
+.env.local
+config.local.py
+
+# 运行数据
+cookies/
+history/
+logs/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
